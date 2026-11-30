@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alyaa Ahmed Abdelaleem | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg-main: #0c0000;
+  --bg-surface: #d32e2e;
+  --bg-light: #f8fafc;
+  --text-dark: #a80730;
+  --text-muted: #000000;
+  --text-light: #f8fafc;
+  --primary: #020202;
+  --primary-hover: #e70e2b;
+  --accent: #0a0202;
+  --border: #e2e8f0;
+  --radius: 14px;
+  --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--text-dark);
+  background-color: #ffffff;
+  line-height: 1.65;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 70px;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--text-dark);
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.btn-nav {
+  background: var(--primary);
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 10px;
+}
+
+.btn-nav:hover {
+  background: var(--primary-hover);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--bg-main), var(--bg-surface));
+  color: var(--text-light);
+  padding: 76px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.15);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.hero-text h1 {
+  font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+  line-height: 1.22;
+  margin-bottom: 14px;
+}
+
+.hero-text h1 span {
+  color: var(--accent);
+}
+
+.hero-text p {
+  color: #cbd5e1;
+  font-size: 1.04rem;
+  max-width: 580px;
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 11px 22px;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1.5px solid #94a3b8;
+  color: var(--text-light);
+}
+
+.hero .btn-outline:hover {
+  border-color: #fff;
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Alyaa AL-shihabi<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact" class="btn-nav">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">IT Student &amp; C++ Developer</span>
+        <h1>Hi, I'm <span>Alyaa Ahmed Abdelaleem</span></h1>
+        <p>
+          IT student and C++ developer skilled in technical support, problem-solving, and sales operations.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">Explore Experience</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="avatar-circle">AA</div>
+        <h3>IT Student</h3>
+        <p>Sohag &bull; Minya University</p>
+        <div class="stats">
+          <div>
+            <strong>4+</strong>
+            <span>Roles</span>
+          </div>
+          <div>
+            <strong>3</strong>
+            <span>Languages</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Professional Experience</h2>
+        <p>Roles across technical support, marketing, brand operations, and sales</p>
+      </div>
+
+      <div class="timeline-list">
+        <article class="exp-card">
+          <div class="exp-top">
+            <div>
+              <h3>Technical Support &amp; Operations, Specialist</h3>
+              <span class="company">Profitron (Internal Operations)</span>
+            </div>
+            <span class="date">9/8/2026</span>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-top">
