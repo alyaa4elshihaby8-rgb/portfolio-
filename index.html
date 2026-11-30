@@ -8,177 +8,330 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-:root {
-  --bg-main: #0c0000;
-  --bg-surface: #d32e2e;
-  --bg-light: #f8fafc;
-  --text-dark: #a80730;
-  --text-muted: #000000;
-  --text-light: #f8fafc;
-  --primary: #020202;
-  --primary-hover: #e70e2b;
-  --accent: #0a0202;
-  --border: #e2e8f0;
-  --radius: 14px;
-  --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
-}
+    :root {
+      --bg-main: #0c0000;
+      --bg-surface: #d32e2e;
+      --bg-light: #f8fafc;
+      --text-dark: #a80730;
+      --text-muted: #000000;
+      --text-light: #f8fafc;
+      --primary: #020202;
+      --primary-hover: #e70e2b;
+      --accent: #38bdf8;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-html {
-  scroll-behavior: smooth;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  color: var(--text-dark);
-  background-color: #ffffff;
-  line-height: 1.65;
-}
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-dark);
+      background-color: #ffffff;
+      line-height: 1.65;
+    }
 
-.container {
-  width: min(1100px, 92%);
-  margin: 0 auto;
-}
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
 
-/* Navbar */
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
-}
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
 
-.nav-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 70px;
-  gap: 16px;
-}
+    .nav-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 70px;
+      gap: 16px;
+    }
 
-.logo {
-  font-size: 1.5rem;
-  font-weight: 800;
-  text-decoration: none;
-  color: var(--text-dark);
-}
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      text-decoration: none;
+      color: var(--text-dark);
+    }
 
-.logo span {
-  color: var(--primary);
-}
+    .logo span {
+      color: var(--primary);
+    }
 
-.nav-links {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
 
-.nav-links a {
-  text-decoration: none;
-  color: var(--text-muted);
-  font-weight: 600;
-  font-size: 0.95rem;
-  transition: color 0.2s ease;
-}
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
 
-.nav-links a:hover {
-  color: var(--primary);
-}
+    .nav-links a:hover {
+      color: var(--primary);
+    }
 
-.btn-nav {
-  background: var(--primary);
-  color: #fff !important;
-  padding: 8px 16px;
-  border-radius: 10px;
-}
+    .btn-nav {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 8px 16px;
+      border-radius: 10px;
+    }
 
-.btn-nav:hover {
-  background: var(--primary-hover);
-}
+    .btn-nav:hover {
+      background: var(--primary-hover);
+    }
 
-/* Hero */
-.hero {
-  background: linear-gradient(135deg, var(--bg-main), var(--bg-surface));
-  color: var(--text-light);
-  padding: 76px 0;
-}
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--bg-main), var(--bg-surface));
+      color: var(--text-light);
+      padding: 76px 0;
+    }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.35fr 0.65fr;
-  gap: 36px;
-  align-items: center;
-}
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 36px;
+      align-items: center;
+    }
 
-.badge {
-  display: inline-block;
-  background: rgba(56, 189, 248, 0.15);
-  color: var(--accent);
-  padding: 6px 14px;
-  border-radius: 999px;
-  font-size: 0.88rem;
-  font-weight: 700;
-  margin-bottom: 14px;
-}
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
 
-.hero-text h1 {
-  font-size: clamp(1.9rem, 3.8vw, 2.85rem);
-  line-height: 1.22;
-  margin-bottom: 14px;
-}
+    .hero-text h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+      line-height: 1.22;
+      margin-bottom: 14px;
+    }
 
-.hero-text h1 span {
-  color: var(--accent);
-}
+    .hero-text h1 span {
+      color: var(--accent);
+    }
 
-.hero-text p {
-  color: #cbd5e1;
-  font-size: 1.04rem;
-  max-width: 580px;
-  margin-bottom: 24px;
-}
+    .hero-text p {
+      color: #e2e8f0;
+      font-size: 1.04rem;
+      max-width: 600px;
+      margin-bottom: 24px;
+    }
 
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
 
-.btn {
-  display: inline-block;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.95rem;
-  padding: 11px 22px;
-  border-radius: 10px;
-  transition: all 0.2s ease;
-}
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 11px 22px;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
 
-.btn-primary {
-  background: var(--primary);
-  color: #fff;
-}
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
 
-.btn-primary:hover {
-  background: var(--primary-hover);
-  transform: translateY(-2px);
-}
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+    }
 
-.btn-outline {
-  border: 1.5px solid #94a3b8;
-  color: var(--text-light);
-}
+    .btn-outline {
+      border: 1.5px solid #cbd5e1;
+      color: var(--text-light);
+    }
 
-.hero .btn-outline:hover {
-  border-color: #fff;
+    .hero .btn-outline:hover {
+      border-color: #fff;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .avatar-circle {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: var(--primary-hover);
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.4rem;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 12px;
+    }
+
+    .hero-card p {
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .stats strong {
+      display: block;
+      font-size: 1.2rem;
+    }
+
+    .stats span {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+    }
+
+    .section-header h2 {
+      font-size: 1.8rem;
+      margin-bottom: 6px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+    }
+
+    .card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+      color: var(--text-muted);
+    }
+
+    .card h3 {
+      color: var(--text-dark);
+      margin-bottom: 4px;
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .company {
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .date {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .skills-list li {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+    }
+
+    .contact-box {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: grid;
+      gap: 12px;
+      color: var(--text-muted);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-box a {
+      color: var(--text-dark);
+      font-weight: 700;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -200,10 +353,10 @@ body {
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-text">
-        <span class="badge">IT Student &amp; C++ Developer</span>
+        <span class="badge">IT Student &bull; C++, C#, HTML &amp; CSS</span>
         <h1>Hi, I'm <span>Alyaa Ahmed Abdelaleem</span></h1>
         <p>
-          IT student and C++ developer skilled in technical support, problem-solving, and sales operations.
+          IT student and C++ developer learning C#, HTML, and CSS, with experience in technical support, problem-solving, and sales operations.
         </p>
         <div class="hero-actions">
           <a href="#experience" class="btn btn-primary">Explore Experience</a>
@@ -237,16 +390,192 @@ body {
         <p>Roles across technical support, marketing, brand operations, and sales</p>
       </div>
 
-      <div class="timeline-list">
-        <article class="exp-card">
-          <div class="exp-top">
-            <div>
-              <h3>Technical Support &amp; Operations, Specialist</h3>
-              <span class="company">Profitron (Internal Operations)</span>
-            </div>
-            <span class="date">9/8/2026</span>
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Technical Support &amp; Operations, Specialist</h3>
+            <span class="company">Profitron (Internal Operations)</span>
           </div>
-        </article>
+          <span class="date">9/8/2026</span>
+        </div>
+      </article>
 
-        <article class="exp-card">
-          <div class="exp-top">
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Marketing Specialist</h3>
+            <span class="company">Human Rights Organization</span>
+          </div>
+          <span class="date">01/2023 - 01/2024</span>
+        </div>
+        <p>Managed targeted digital content and data-driven communication campaigns.</p>
+      </article>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Brand Operations</h3>
+            <span class="company">LunaCraft Brand (Online)</span>
+          </div>
+          <span class="date">01/2021 - 06/2023</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Real Estate Sales Agent</h3>
+            <span class="company">The Investor Company</span>
+          </div>
+          <span class="date">Present</span>
+        </div>
+        <p>Promoted AlMostathmer residential units and managed client viewings, client loyalty, negotiations, and structured databases.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Education</h2>
+        <p>Information Technology &mdash; Minya University</p>
+      </div>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Bachelor of Information Technology</h3>
+            <p class="company">Faculty of Science, Minya University</p>
+          </div>
+          <span class="date">09/2025</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Skills &amp; Languages</h2>
+        <p>Core technical, operational, and language strengths</p>
+      </div>
+
+      <ul class="skills-list">
+        <li>C++</li>
+        <li>C# (Learning)</li>
+        <li>HTML (Learning)</li>
+        <li>CSS (Learning)</li>
+        <li>Problem Solving</li>
+        <li>Analytical Thinking</li>
+        <li>Technical Support</li>
+        <li>Sales &amp; Negotiation</li>
+        <li>Time Management &amp; Task Organization</li>
+        <li>Digital Presence</li>
+        <li>Fast Learner</li>
+        <li>Arabic (Native/Bilingual)</li>
+        <li>English (Conversational Technical)</li>
+        <li>German (Basic Beginner/Intermediate, Actively Learning)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Courses &amp; Certifications</h2>
+        <p>Continuous learning in software, web, databases, marketing, and UI/UX</p>
+      </div>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Core IT &amp; Software Skills</h3>
+            <p class="company">C++, Problem-Solving, OOP, Hardware/Software Troubleshooting, ICDL Certified</p>
+          </div>
+          <span class="date">2025-2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Web &amp; Programming Development</h3>
+            <p class="company">Learning C#, HTML, and CSS alongside C++</p>
+          </div>
+          <span class="date">2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Databases &amp; Query Languages</h3>
+            <p class="company">Database Design &amp; Management, SQL, Relational Databases</p>
+          </div>
+          <span class="date">2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>Marketing &amp; UI/UX</h3>
+            <p class="company">Marketing &amp; UI/UX Fundamentals</p>
+          </div>
+          <span class="date">2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="exp-top">
+          <div>
+            <h3>ICDL Certified</h3>
+            <p class="company">International Computer Driving Licence</p>
+          </div>
+          <span class="date">2023-2024</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Me</h2>
+        <p>Get in touch via phone, email, or social links</p>
+      </div>
+
+      <div class="contact-box">
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:01125948074">01125948074</a> &bull;
+          <a href="tel:01124444389">01124444389</a>
+        </p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:alyaa4elshihaby8@gmail.com">alyaa4elshihaby8@gmail.com</a>
+        </p>
+        <p>
+          <strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/alyaa-al-shihabi-7536693b5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        </p>
+        <p>
+          <strong>Instagram:</strong>
+          <a href="https://www.instagram.com/alyaa_al_shihabi?avpt=MWN4NDN4bWg3NnpmMw==" target="_blank" rel="noopener noreferrer">@alyaa_al_shihabi</a>
+        </p>
+        <p><strong>Location:</strong> Sohag &amp; Minya, Egypt</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Alyaa Ahmed Abdelaleem. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
